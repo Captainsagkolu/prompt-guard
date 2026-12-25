@@ -1,0 +1,60 @@
+{
+  "name": "data_analysis",
+  "critical_fields": [
+    {
+      "id": "source",
+      "question": "Veri kaynağı? (CSV/DB/API/Excel)",
+      "detect": [
+        "csv",
+        "excel",
+        "api",
+        "database",
+        "sql",
+        "kaynak"
+      ],
+      "default": "CSV",
+      "priority": "high"
+    },
+    {
+      "id": "output_format",
+      "question": "Çıktı? (rapor/dashboard/grafik/özet)",
+      "detect": [
+        "rapor",
+        "dashboard",
+        "grafik",
+        "chart",
+        "özet",
+        "çıktı"
+      ],
+      "default": "Özet + grafik",
+      "priority": "high"
+    },
+    {
+      "id": "cleaning",
+      "question": "Veri temizleme kuralları?",
+      "detect": [
+        "temizle",
+        "clean",
+        "eksik",
+        "null",
+        "aykırı",
+        "outlier"
+      ],
+      "default": "Eksik satır at",
+      "priority": "medium"
+    },
+    {
+      "id": "refresh",
+      "question": "Tek seferlik mi tekrar mı?",
+      "detect": [
+        "tekrar",
+        "cron",
+        "zamanlanmış",
+        "schedule",
+        "refresh"
+      ],
+      "default": "Tek seferlik",
+      "priority": "low"
+    }
+  ]
+}
